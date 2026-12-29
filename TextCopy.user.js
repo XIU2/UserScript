@@ -100,7 +100,6 @@
 // @match       *://*.educoder.net/*
 // @supportURL  https://github.com/WindrunnerMax/TKScript/issues
 // @license     GPL License
-// @installURL  https://github.com/WindrunnerMax/TKScript
 // @updateURL   https://raw.githubusercontent.com/mobaiit/UserScript/master/TextCopy.user.js
 // @downloadURL https://raw.githubusercontent.com/mobaiit/UserScript/master/TextCopy.user.js
 // @run-at      document-start
