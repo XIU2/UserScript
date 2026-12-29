@@ -19,6 +19,7 @@
 
 |  | 脚本名称 | 脚本功能 | 安装 \| 备用 |
 | :----: | :---- | :---- | :----: |
+| [<img src="https://linux.do/favicon.ico" height="16px" />](https://linux.do) | **LINUX DO 论坛增强**（作者 mobaiit，本 fork 新增） | **只看楼主/某人**、楼主标记、关注词高亮、隐藏已读、快捷回复、到1楼/最新楼、本地收藏... | **[安装](https://raw.githubusercontent.com/mobaiit/UserScript/master/LinuxDo-Enhanced.user.js)** |
 | [<img src="https://avatars.githubusercontent.com/u/54703944?s=16&v=4" height="16px" />](https://github.com/XIU2) | **护眼模式** | 简单有效的全网通用护眼模式、夜间模式、暗黑模式~ | **[安装](https://greasyfork.org/zh-CN/scripts/426377)** \| **[备用](https://bitbucket.org/xiu2/userscript/raw/master/DarkMode.user.js)** |
 | [<img src="https://static.zhihu.com/heifetz/favicon.ico" height="16px" />](https://www.zhihu.com/people/xiu2) | **知乎 美化** | 宽屏显示、**暗黑模式**、**屏蔽首页活动**、调整图片最大高度... | **[安装](https://greasyfork.org/zh-CN/scripts/412212)** \| **[备用](https://bitbucket.org/xiu2/userscript/raw/master/Zhihu-Beautification.user.js)** |
 | [<img src="https://static.zhihu.com/heifetz/favicon.ico" height="16px" />](https://www.zhihu.com/people/xiu2) | **知乎 增强** | **移除登录弹窗**、**屏蔽首页视频**、屏蔽用户、屏蔽关键词... | **[安装](https://greasyfork.org/zh-CN/scripts/419081)** \| **[备用](https://bitbucket.org/xiu2/userscript/raw/master/Zhihu-Enhanced.user.js)** |
