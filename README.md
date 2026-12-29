@@ -13,6 +13,12 @@
 > _分享我其他开源项目：[**TrackersList.com** - 全网热门 BT Tracker 列表！有效提高 BT 下载速度~](https://github.com/XIU2/TrackersListCollection) <img src="https://img.shields.io/github/stars/XIU2/TrackersListCollection.svg?style=flat-square&label=Star&color=4285dd&logo=github" height="16px" />_  
 > _[**CloudflareSpeedTest** - 🌩 测试 Cloudflare CDN 延迟和速度，获取最快 IP~](https://github.com/XIU2/CloudflareSpeedTest) <img src="https://img.shields.io/github/stars/XIU2/CloudflareSpeedTest.svg?style=flat-square&label=Star&color=4285dd&logo=github" height="16px" />_  
 
+## 一键订阅全部脚本（ScriptCat）
+
+装了 [ScriptCat](https://docs.scriptcat.org/) 的话，点这个链接确认一次，全部脚本自动装好，之后仓库增删改脚本会自动同步：**[订阅 mobaiit 油猴脚本合集](https://raw.githubusercontent.com/mobaiit/UserScript/master/mobaiit.user.sub.js)**
+
+> Tampermonkey 不支持订阅模式，只能逐个安装下表脚本，或把仓库里全部 `.user.js` 打包成 zip 后在「实用工具 → 导入」一次导入。
+
 ## 脚本列表
 
 > _详细的**脚本介绍、使用说明、截图演示**等信息，请点击 **`[安装]`** 查看~（或去本项目 [Wiki](https://github.com/XIU2/UserScript/wiki) 查看_  

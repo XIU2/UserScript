@@ -1,0 +1,55 @@
+// ==UserSubscribe==
+// @name         mobaiit 油猴脚本合集
+// @description  一键订阅 mobaiit/UserScript 全部脚本，仓库更新后自动同步增删改
+// @author       mobaiit
+// @connect      bbs.xuexiniu.com
+// @connect      bitbucket.org
+// @connect      cdn.jsdmirror.com
+// @connect      fastly.jsdelivr.net
+// @connect      g.blfrp.cn
+// @connect      gcore.jsdelivr.net
+// @connect      gh-proxy.org
+// @connect      gh.catmak.name
+// @connect      ghfast.top
+// @connect      ghproxy.cfd
+// @connect      ghproxy.net
+// @connect      hk.gh-proxy.org
+// @connect      hub.glowp.xyz
+// @connect      js.cdn.haah.net
+// @connect      jsd.onmicrosoft.cn
+// @connect      jsd.proxy.aks.moe
+// @connect      jsdelivr.pai233.top
+// @connect      raw.dgithub.xyz
+// @connect      raw.kkgithub.com
+// @connect      res3.doc88.com
+// @connect      userscript.h233.eu.org
+// @connect      userscript.xiu2.xyz
+// @connect      weili.ooopic.com
+// @connect      wget.la
+// @connect      www.xuexiniu.com
+// @connect      www.ykmh.com
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/3dm-Beautification.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/3dm-Enhanced.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/52pojie-Beautification.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/52pojie-Enhanced.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/Autopage.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/DarkMode.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/DuckDuckGo-Enhanced.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/GithubEnhanced-High-Speed-Download.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/GoogleTranslate-Beautification.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/HTML5Volume.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/Hostloc-Enhanced.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/Lanzou-Enhanced.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/LinuxDo-Enhanced.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/Muse-AutoApprove.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/Ping.Sx-Enhanced.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/RightClick_ScrollBar_BackToTop.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/SteamWorkshopImageRepair.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/TargetBlank.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/TextCopy.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/V2ex-Enhanced.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/Zhihu-Beautification.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/Zhihu-Enhanced.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/Zhiyoo-Beautification.user.js
+// @scriptUrl    https://raw.githubusercontent.com/mobaiit/UserScript/master/Zhiyoo-Enhanced.user.js
+// ==/UserSubscribe==
